@@ -1,0 +1,7 @@
+project_id = "swnnulswjbxehvzsbqmg"
+
+[functions.style-transfer]
+verify_jwt = false
+
+[functions.object-removal]
+verify_jwt = false
